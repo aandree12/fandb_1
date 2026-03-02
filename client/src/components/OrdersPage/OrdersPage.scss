@@ -1,0 +1,73 @@
+@import '../ProductsPage/ProductsPage.scss';
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.order-card {
+  @include card();
+  padding: 16px;
+
+  .order-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid $border;
+
+    .order-id {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: $primary;
+    }
+
+    .order-date {
+      opacity: 0.7;
+      font-size: 0.9rem;
+    }
+
+    .order-total {
+      font-weight: 600;
+      color: #a5f3fc;
+      margin-left: auto;
+    }
+  }
+
+  .order-items {
+    h4 {
+      margin: 0 0 8px 0;
+      font-size: 0.95rem;
+      opacity: 0.8;
+    }
+
+    .order-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+      font-size: 0.9rem;
+
+      &:not(:last-child) {
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+      }
+    }
+  }
+}
+
+.hint {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-top: 8px;
+  
+  a {
+    color: $primary;
+    text-decoration: none;
+    
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
